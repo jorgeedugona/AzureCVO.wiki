@@ -51,3 +51,5 @@ Welcome to the PoSH Scripts to deploy CVO in Azure wiki!
 <p align="center">
   <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image08.png" alt="Main Menu"/>
 </p>
+
+### Continue with [OCCM Deployment](https://github.com/jorgeedugona/AzureCVO/wiki/OCCM-deployment)
