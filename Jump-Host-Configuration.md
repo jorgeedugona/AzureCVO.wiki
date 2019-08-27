@@ -35,180 +35,24 @@
 
  **20.** Download the below packages: <br /> 
 
-* .zip file of the vdbench binaries (the binaries can be downloaded from the Oracle website, an account with Oracle is needed).
+* .zip file of the vdbench binaries (the binaries can be downloaded from the Oracle website, an account with Oracle is needed). <br />
 [http://www.oracle.com/technetwork/server-storage/vdbench-downloads-1901681.html](http://www.oracle.com/technetwork/server-storage/vdbench-downloads-1901681.html)
 
-* Download Powershell 5.1, and install the upgrade. A reboot will be needed.
+* Download Powershell 5.1, and install the upgrade. A reboot will be needed <br />
 [https://www.microsoft.com/en-us/download/details.aspx?id=54616](https://www.microsoft.com/en-us/download/details.aspx?id=54616)
 
-* Download POC-Toolkit-1.5
+### PowerShell 5.1 Installation <br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image20.png" alt="PowerShell 5.1 Installation"/>
+</p>
 
+### PowerShell 5.1 Installation <br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image21.png" alt="PowerShell 5.1 Installation"/>
+</p>
 
-
-* After installing PoSH 5.1, download NetApp Powershell toolkit 9.6. 
+* After installing PoSH 5.1 and rebooting the Jump Host, download NetApp Powershell toolkit 9.6. <br /> 
 [https://mysupport.netapp.com/tools/download/ECMLP2310788DT.html?productID=61926&pcfContentID=ECMLP2310788](https://mysupport.netapp.com/tools/download/ECMLP2310788DT.html?productID=61926&pcfContentID=ECMLP2310788)
 
-
-
- 
-
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image19.png" alt="Main Menu"/>
-</p>
-
-  **21.**   <br />
-
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image20.png" alt="Main Menu"/>
-</p>
-
-  **22.**   <br />
-
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image21.png" alt="Main Menu"/>
-</p>
-
-  **23.**   <br />
-
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image22.png" alt="Main Menu"/>
-</p>
-
-  **24.**   <br />
-
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image23.png" alt="Main Menu"/>
-</p>
-
-  **25.**   <br />
-
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image24.png" alt="Main Menu"/>
-</p>
-
-  **26.**   <br />
-
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image25.png" alt="Main Menu"/>
-</p>
-
-  **27.**   <br />
-
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image26.png" alt="Main Menu"/>
-</p>
-
-  **28.**   <br />
-
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image27.png" alt="Main Menu"/>
-</p>
-
-  **29.**   <br />
-
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image28.png" alt="Main Menu"/>
-</p>
-
-  **30.**   <br />
-
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image29.png" alt="Main Menu"/>
-</p>
-
-  **17.**   <br />
-
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image30.png" alt="Main Menu"/>
-</p>
-
-  **17.**   <br />
-
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image31.png" alt="Main Menu"/>
-</p>
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image32.png" alt="Main Menu"/>
-</p>
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image33.png" alt="Main Menu"/>
-</p>
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image34.png" alt="Main Menu"/>
-</p>
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image35.png" alt="Main Menu"/>
-</p>
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image36.png" alt="Main Menu"/>
-</p>
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image37.png" alt="Main Menu"/>
-</p>
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image38.png" alt="Main Menu"/>
-</p>
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image39.png" alt="Main Menu"/>
-</p>
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image40.png" alt="Main Menu"/>
-</p>
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image41.png" alt="Main Menu"/>
-</p>
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image42.png" alt="Main Menu"/>
-</p>
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image43.png" alt="Main Menu"/>
-</p>
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image44.png" alt="Main Menu"/>
-</p>
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image45.png" alt="Main Menu"/>
-</p>
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image46.png" alt="Main Menu"/>
-</p>
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image47.png" alt="Main Menu"/>
-</p>
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image48.png" alt="Main Menu"/>
-</p>
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image49.png" alt="Main Menu"/>
-</p>
+* Download POC-Toolkit-1.5. <br />
+[https://github.com/jorgeedugona/AzureCVO/raw/master/POC-Toolkit-1.5.zip](https://github.com/jorgeedugona/AzureCVO/raw/master/POC-Toolkit-1.5.zip)
