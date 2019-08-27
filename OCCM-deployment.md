@@ -33,7 +33,7 @@
   <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image13.png" alt="Main Menu"/>
 </p>
 
-  **14.** Finish and launch OCCM, check the deployment status in Azure portal  "**Azure_CVO.ps1**" file.  <br />
+  **14.** Finish and launch OCCM, check the deployment status in Azure portal.  <br />
 
 ### Main Menu Image <br />
 <p align="center">
