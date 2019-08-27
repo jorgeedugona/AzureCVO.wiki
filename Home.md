@@ -1,69 +1,107 @@
-Welcome to the AzureCVO wiki!
+Welcome to the PoSH Scripts to deploy CVO in Azure wiki!
+### To run the Script: 
 
-### Execution PoSH Script <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image01.png" alt="Main Menu"/>
-</p>
+  **1.** Download "**Azure_CVO.ps1**", "**Variables.ps1**" and "**Azure_CVO_Functions.psm1**".  <br />
+
+  **2.** Open an ISE PowerShell window and open "**Variables.ps1**" to check the variables.  <br />
 
 ### Variables File <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image02.png" alt="Main Menu"/>
 </p>
 
-### Variables File <br />
+  **3.** Open a PowerShell console and execute the  "**Azure_CVO.ps1**" file.  <br />
+
+### Execution PoSH Script <br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image01.png" alt="Main Menu"/>
+</p>
+
+  **4.** Sign into your Azure Account.  <br />
+
+### Azure Account <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image03.png" alt="Main Menu"/>
 </p>
 
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image04.png" alt="Main Menu"/>
-</p>
+   **5.** Select your PAYG Azure Subscription and chick OK.  <br />
 
-### Main Menu Image <br />
+### Select PAYS Subscription <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image05.png" alt="Main Menu"/>
 </p>
+
+  **6.** PoSH script will create all the objects required to run CVO in Azure (e.g. Resource Group, Virtual Networks, Security Rules).  <br />
+
 ### Main Menu Image <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image06.png" alt="Main Menu"/>
 </p>
+
+  **8.** Open a PowerShell console and execute the  "**Azure_CVO.ps1**" file.  <br />
+
 ### Main Menu Image <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image07.png" alt="Main Menu"/>
 </p>
+
+  **9.** Open a PowerShell console and execute the  "**Azure_CVO.ps1**" file.  <br />
+
 ### Main Menu Image <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image08.png" alt="Main Menu"/>
 </p>
+
+  **10.** Open a PowerShell console and execute the  "**Azure_CVO.ps1**" file.  <br />
+
 ### Main Menu Image <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image09.png" alt="Main Menu"/>
 </p>
+
+  **11.** Open a PowerShell console and execute the  "**Azure_CVO.ps1**" file.  <br />
+
 ### Main Menu Image <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image10.png" alt="Main Menu"/>
 </p>
+
+  **12.** Open a PowerShell console and execute the  "**Azure_CVO.ps1**" file.  <br />
+
 ### Main Menu Image <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image11.png" alt="Main Menu"/>
 </p>
+
+  **13.** Open a PowerShell console and execute the  "**Azure_CVO.ps1**" file.  <br />
+
 ### Main Menu Image <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image12.png" alt="Main Menu"/>
 </p>
+
+  **14.** Open a PowerShell console and execute the  "**Azure_CVO.ps1**" file.  <br />
+
 ### Main Menu Image <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image13.png" alt="Main Menu"/>
 </p>
+
+  **15.** Open a PowerShell console and execute the  "**Azure_CVO.ps1**" file.  <br />
+
 ### Main Menu Image <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image14.png" alt="Main Menu"/>
 </p>
+
+  **16.** Open a PowerShell console and execute the  "**Azure_CVO.ps1**" file.  <br />
+
 ### Main Menu Image <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image15.png" alt="Main Menu"/>
 </p>
+
+  **17.** Open a PowerShell console and execute the  "**Azure_CVO.ps1**" file.  <br />
 
 ### Main Menu Image <br />
 <p align="center">
