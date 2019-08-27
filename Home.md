@@ -31,67 +31,74 @@ Welcome to the PoSH Scripts to deploy CVO in Azure wiki!
   <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image05.png" alt="Main Menu"/>
 </p>
 
-  **6.** PoSH script will create all the objects required to run CVO in Azure (e.g. Resource Group, Virtual Networks, Security Rules).  <br />
+  **6.** PoSH script will create all the objects required to run CVO in Azure (e.g. Resource Group, Virtual Networks, Security Rules, Windows JumpHost, Linux Workers).  <br />
 
-### Main Menu Image <br />
+### Azure_CVO.ps1 Running... <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image06.png" alt="Main Menu"/>
 </p>
 
-  **8.** Open a PowerShell console and execute the  "**Azure_CVO.ps1**" file.  <br />
+  **7.** Check the creation status of the JUMPHOST and Linux(s) workers with the command "**Get-Job**" file.  <br />
 
 ### Main Menu Image <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image07.png" alt="Main Menu"/>
 </p>
 
-  **9.** Open a PowerShell console and execute the  "**Azure_CVO.ps1**" file.  <br />
+  **8.** Check the progress using the Azure portal   "**Azure_CVO.ps1**" file.  <br />
 
-### Main Menu Image <br />
+### Azure Portal <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image08.png" alt="Main Menu"/>
+</p>
+
+  **9.** OCCM can be deployed whilst the VMs are being created, go to [cloud.netapp.com](cloud.netapp.com) create an account if you don't have one already. Select Azure to host OCCM.  <br />
+  
+### Select Azure to deploy OCCM (OnCommand Cloud Manager) <br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image09.png" alt="Main Menu"/>
 </p>
 
   **10.** Open a PowerShell console and execute the  "**Azure_CVO.ps1**" file.  <br />
 
 ### Main Menu Image <br />
 <p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image09.png" alt="Main Menu"/>
+  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image10.png" alt="Main Menu"/>
 </p>
 
   **11.** Open a PowerShell console and execute the  "**Azure_CVO.ps1**" file.  <br />
 
 ### Main Menu Image <br />
 <p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image10.png" alt="Main Menu"/>
+  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image11.png" alt="Main Menu"/>
 </p>
 
   **12.** Open a PowerShell console and execute the  "**Azure_CVO.ps1**" file.  <br />
 
 ### Main Menu Image <br />
 <p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image11.png" alt="Main Menu"/>
+  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image12.png" alt="Main Menu"/>
 </p>
 
   **13.** Open a PowerShell console and execute the  "**Azure_CVO.ps1**" file.  <br />
 
 ### Main Menu Image <br />
 <p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image12.png" alt="Main Menu"/>
+  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image13.png" alt="Main Menu"/>
 </p>
 
   **14.** Open a PowerShell console and execute the  "**Azure_CVO.ps1**" file.  <br />
 
 ### Main Menu Image <br />
 <p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image13.png" alt="Main Menu"/>
+  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image14.png" alt="Main Menu"/>
 </p>
 
   **15.** Open a PowerShell console and execute the  "**Azure_CVO.ps1**" file.  <br />
 
 ### Main Menu Image <br />
 <p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image14.png" alt="Main Menu"/>
+  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image15.png" alt="Main Menu"/>
 </p>
 
   **16.** Open a PowerShell console and execute the  "**Azure_CVO.ps1**" file.  <br />
@@ -101,12 +108,9 @@ Welcome to the PoSH Scripts to deploy CVO in Azure wiki!
   <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image15.png" alt="Main Menu"/>
 </p>
 
+
   **17.** Open a PowerShell console and execute the  "**Azure_CVO.ps1**" file.  <br />
 
-### Main Menu Image <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/AzureCVO/blob/master/Images/Image15.png" alt="Main Menu"/>
-</p>
 
 ### Main Menu Image <br />
 <p align="center">
